@@ -10,6 +10,6 @@
   <summary><strong>Week 1</strong></summary>
 
   - Assignments
-    - [Pre-Lab #1](Pre-Lab-1.md)
+    - [Pre-Lab #1](Pre-Lab-1)
     - [Reading](./readings/An_Introduction_to_Critical_Cartography.pdf)
 </details>
