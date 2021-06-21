@@ -11,5 +11,5 @@
 
   - Assignments
     - [Pre-Lab #1](Pre-Lab-1)
-    - [Reading](./readings/An_Introduction_to_Critical_Cartography.pdf)
+    - [Reading](https://github.com/albertkun/211A-ASIAAM-191A/blob/master/Week_01/Materials/An_Introduction_to_Critical_Cartography.pdf)
 </details>
