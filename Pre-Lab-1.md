@@ -21,6 +21,9 @@ I have provided these guides to help on:
 If you have any further trouble with these steps, be sure reach out to me [albertkun@idre.ucla.edu](mailto:albertkun@idre.ucla.edu) before the lab session.
 
 ### Optional Technical Readings:
-- HTML Basics - https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics
-- CSS Basics - https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/CSS_basics
-- JavaScript Basics - https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/JavaScript_basics
+- HTML Basics
+https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics
+- CSS Basics
+https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/CSS_basics
+- JavaScript Basics
+https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/JavaScript_basics
