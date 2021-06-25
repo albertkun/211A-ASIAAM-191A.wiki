@@ -5,6 +5,7 @@
   - [Home](./)
   - [Syllabus](Syllabus)
   - [Office Hours](Syllabus#office-hours)
+  - [Guides](Guides)
 </details>
 <details>
   <summary><strong>Week 1</strong></summary>
