@@ -30,3 +30,13 @@
     - [Group Assignment 2](Group-Assignment-2)
     - [Reading](https://onlinelibrary.wiley.com/doi/epdf/10.1002/j.1681-4835.2006.tb00163.x)
 </details>
+
+<details>
+  <summary><strong>Week 4</strong></summary>
+
+  - Assignments
+    - [Thinking Cap 4](Thinking-Cap-4)
+    - [Group Assignment 3](Group-Assignment-3)
+    - [Pre-Lab 4](Pre-lab-4)
+    - [Reading](https://github.com/albertkun/211A-ASIAAM-191A/blob/master/Week_04/Materials/Design_Justice.pdf)
+</details>
