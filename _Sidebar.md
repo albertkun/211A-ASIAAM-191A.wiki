@@ -35,7 +35,7 @@
   <summary><strong>Week 4</strong></summary>
 
   - Assignments
-    - [Thinking Cap 4](Thinking-Cap-4)
+    - [Thinking Cap 3](Thinking-Cap-3)
     - [Group Assignment 3](Group-Assignment-3)
     - [Pre-Lab 4](Pre-lab-4)
     - [Reading](https://github.com/albertkun/211A-ASIAAM-191A/blob/master/Week_04/Materials/Design_Justice.pdf)
